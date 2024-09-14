@@ -16,3 +16,4 @@ idrid:
 
 messidor:
   images_dir: "datasets/Messidor_tiff"
+# Add paths configuration file
