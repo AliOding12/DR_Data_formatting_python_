@@ -74,3 +74,4 @@ def match_pairs(images_dir: Path, masks_dir: Path) -> List[Tuple[Path, Path]]:
         if m:
             pairs.append((img, m))
     return pairs
+# Add utility functions for data processing
