@@ -34,3 +34,4 @@ def main():
 if __name__ == "__main__":
     main()
 # Add format conversion script
+# Add support for additional formats
