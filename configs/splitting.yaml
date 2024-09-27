@@ -3,3 +3,4 @@ test_size: 0.1
 seed: 42
 task: "classification"   # or "segmentation"
 # Add data splitting configuration
+# Add stratified split option
