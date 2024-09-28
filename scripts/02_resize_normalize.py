@@ -82,3 +82,4 @@ if __name__ == "__main__":
     main()
 # Add resize and normalization script
 # Optimize resize and normalization
+# Refactor data splitting and normalization

@@ -96,3 +96,4 @@ if __name__ == "__main__":
     main()
 # Add data splitting script
 # Fix bug in data splitting script
+# Refactor data splitting and normalization
