@@ -77,3 +77,4 @@ def match_pairs(images_dir: Path, masks_dir: Path) -> List[Tuple[Path, Path]]:
 # Add utility functions for data processing
 # Add data loading helpers to utils
 # Add logging utilities
+# Fix logging format in utils
