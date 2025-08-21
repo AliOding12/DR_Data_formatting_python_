@@ -1,0 +1,4 @@
+val_size: 0.1
+test_size: 0.1
+seed: 42
+task: "classification"   # or "segmentation"

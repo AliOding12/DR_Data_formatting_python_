@@ -1,0 +1,18 @@
+
+---
+
+## `configs/paths.yaml`
+```yaml
+# Example paths (edit as needed)
+aptos_2019:
+  images_dir: "datasets/APTOS_2019/train_images"
+  labels_csv: "datasets/APTOS_2019/train.csv"
+  filename_col: "id_code"
+  label_col: "diagnosis"
+
+idrid:
+  images_dir: "datasets/IDRiD/images"
+  masks_dir: "datasets/IDRiD/masks"
+
+messidor:
+  images_dir: "datasets/Messidor_tiff"
